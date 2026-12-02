@@ -22,9 +22,6 @@ const duplicates2 = [
 ];
 
 function removeDuplicates(param) {
-  // con indexof -- solo devuelve primero
-  //pasar a otro array no porque dice eliminar...
-  //for i y for j?  pero si eliminamos cosas cambia longitud yno vería todos los elem
   for(let i=0; i<param.length; i++) {
     let current = param[i];
     for(let j=i+1; j<param.length; j++){
